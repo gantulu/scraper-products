@@ -170,7 +170,31 @@ async function extractProduct(browser, product) {
 
   try {
     const shopifyProduct = await getShopifyProduct(product.url);
-    const optionNames = (shopifyProduct.options ?? []).map(optionName);
+    const rawOptions = shopifyProduct.options ?? null;
+    const rawVariants = Array.isArray(shopifyProduct.variants) ? shopifyProduct.variants : [];
+    result.shopify_debug = {
+      payload_keys: Object.keys(shopifyProduct),
+      id: shopifyProduct.id ?? null,
+      handle: shopifyProduct.handle ?? null,
+      title: shopifyProduct.title ?? null,
+      options_type: Array.isArray(rawOptions) ? "array" : typeof rawOptions,
+      options_raw: rawOptions,
+      variants_count: rawVariants.length,
+      variant_sample: rawVariants.slice(0, 4).map((variant) => ({
+        id: variant.id ?? null,
+        title: variant.title ?? null,
+        option1: variant.option1 ?? null,
+        option2: variant.option2 ?? null,
+        option3: variant.option3 ?? null,
+        public_title: variant.public_title ?? null,
+        featured_image: variant.featured_image ?? null,
+        featured_media: variant.featured_media ?? null,
+        image_id: variant.image_id ?? null
+      })),
+      images_count: Array.isArray(shopifyProduct.images) ? shopifyProduct.images.length : null,
+      image_sample: Array.isArray(shopifyProduct.images) ? shopifyProduct.images.slice(0, 5) : null
+    };
+    const optionNames = (Array.isArray(rawOptions) ? rawOptions : []).map(optionName);
     if (!optionNames.some((name) => name.toLowerCase() === "color")) {
       result.status = "skipped";
       result.reason = "Shopify .js product data has no Color option.";
