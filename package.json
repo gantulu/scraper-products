@@ -1,0 +1,17 @@
+{
+  "name": "machines-shopify-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extract Shopify product color options and matching gallery images from Machines Malaysia.",
+  "type": "module",
+  "scripts": {
+    "extract:colors": "node scripts/extract-colors.js",
+    "extract:colors:write": "node scripts/extract-colors.js --write"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}
