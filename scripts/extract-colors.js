@@ -198,6 +198,28 @@ async function extractProduct(browser, product) {
         }
       }
       result.colors = uniqueByName(result.colors);
+
+      // One gallery URL cannot confidently identify multiple distinct colors.
+      const imageOwners = new Map();
+      for (const color of result.colors) {
+        const owners = imageOwners.get(color.img_src) ?? [];
+        owners.push(color.name);
+        imageOwners.set(color.img_src, owners);
+      }
+      const ambiguousImages = new Set(
+        [...imageOwners.entries()].filter(([, owners]) => owners.length > 1).map(([src]) => src)
+      );
+      for (const [img_src, owners] of imageOwners.entries()) {
+        if (owners.length > 1) {
+          result.errors.push({
+            colors: owners,
+            img_src,
+            error: "Ambiguous mapping: the same gallery image was returned for multiple colors."
+          });
+        }
+      }
+      result.colors = result.colors.filter((color) => !ambiguousImages.has(color.img_src));
+
       if (!result.colors.length) result.status = "failed";
       else if (result.errors.length) result.status = "partial";
     } finally {
