@@ -47,6 +47,10 @@ function normalizeText(value) {
   return String(value ?? "").replace(/\s+/g, " ").trim();
 }
 
+function optionName(option) {
+  return normalizeText(typeof option === "string" ? option : option?.name);
+}
+
 function uniqueByName(items) {
   const seen = new Set();
   return items.filter((item) => {
@@ -65,18 +69,14 @@ async function getShopifyProduct(productUrl) {
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(20000)
   });
-  if (!response.ok) {
-    throw new Error(`Shopify .js endpoint returned HTTP ${response.status}`);
-  }
+  if (!response.ok) throw new Error(`Shopify .js endpoint returned HTTP ${response.status}`);
   return response.json();
 }
 
 async function readColorChoices(page, shopifyProduct) {
   const roots = page.locator(COLOR_ROOT);
   const rootCount = await roots.count();
-  if (!rootCount) {
-    throw new Error('Color selector [data-option="Color"] was not found.');
-  }
+  if (!rootCount) throw new Error('Color selector [data-option="Color"] was not found.');
 
   const candidates = [];
   for (let rootIndex = 0; rootIndex < rootCount; rootIndex += 1) {
@@ -86,7 +86,11 @@ async function readColorChoices(page, shopifyProduct) {
     );
     const count = await interactive.count();
     if (!count) {
-      const name = normalizeText(await root.innerText().catch(() => ""));
+      const name = normalizeText(
+        (await root.getAttribute("data-value")) ||
+        (await root.getAttribute("aria-label")) ||
+        (await root.innerText().catch(() => ""))
+      );
       if (name) candidates.push({ name, locator: root });
       continue;
     }
@@ -104,19 +108,22 @@ async function readColorChoices(page, shopifyProduct) {
     }
   }
 
-  let choices = uniqueByName(candidates);
-  if (!choices.length && Array.isArray(shopifyProduct.options)) {
-    const colorOption = shopifyProduct.options.find((option) =>
-      normalizeText(option.name).toLowerCase() === "color"
+  const choices = uniqueByName(candidates);
+  if (!choices.length) {
+    const colorOption = (shopifyProduct.options ?? []).find(
+      (option) => optionName(option).toLowerCase() === "color"
     );
-    if (colorOption && Array.isArray(colorOption.values)) {
+    if (colorOption) {
+      const variants = (shopifyProduct.variants ?? [])
+        .map((variant) => [variant.option1, variant.option2, variant.option3].filter(Boolean))
+        .flat();
       throw new Error(
-        "Shopify JSON lists Color values, but no selectable color controls could be read from the page: " +
-        colorOption.values.join(", ")
+        "Shopify product has a Color option, but no selectable values were found in the page selector. " +
+        `Variant option values seen: ${[...new Set(variants)].join(", ") || "none"}`
       );
     }
+    throw new Error("No color values could be read from the page selector.");
   }
-  if (!choices.length) throw new Error("No color values could be read from the selector.");
   return choices;
 }
 
@@ -139,14 +146,12 @@ async function readSelectedGalleryImage(page) {
   const candidates = [];
 
   for (let i = 0; i < count; i += 1) {
-    const image = images.nth(i);
-    const data = await image.evaluate((img) => ({
+    const data = await images.nth(i).evaluate((img) => ({
       src: img.currentSrc || img.src || img.getAttribute("src") || "",
       alt: img.alt || "",
       visible: Boolean(img.getClientRects().length),
       complete: img.complete,
-      naturalWidth: img.naturalWidth,
-      parentClass: img.parentElement?.className || ""
+      naturalWidth: img.naturalWidth
     })).catch(() => null);
 
     if (!data?.src || !data.visible || !data.complete || data.naturalWidth === 0) continue;
@@ -157,28 +162,15 @@ async function readSelectedGalleryImage(page) {
   if (!first) return null;
   const parsed = new URL(first.src);
   if (!["http:", "https:"].includes(parsed.protocol)) return null;
-  return {
-    img_src: first.src,
-    alt: first.alt,
-    gallery_image_count: candidates.length
-  };
+  return { img_src: first.src, alt: first.alt, gallery_image_count: candidates.length };
 }
 
 async function extractProduct(browser, product) {
-  const result = {
-    product: product.name,
-    url: product.url,
-    status: "ok",
-    colors: [],
-    errors: []
-  };
-  let shopifyProduct;
+  const result = { product: product.name, url: product.url, status: "ok", colors: [], errors: [] };
 
   try {
-    shopifyProduct = await getShopifyProduct(product.url);
-    const optionNames = Array.isArray(shopifyProduct.options)
-      ? shopifyProduct.options.map((option) => normalizeText(option.name))
-      : [];
+    const shopifyProduct = await getShopifyProduct(product.url);
+    const optionNames = (shopifyProduct.options ?? []).map(optionName);
     if (!optionNames.some((name) => name.toLowerCase() === "color")) {
       result.status = "skipped";
       result.reason = "Shopify .js product data has no Color option.";
@@ -194,7 +186,7 @@ async function extractProduct(browser, product) {
       for (const choice of choices) {
         try {
           await clickColorChoice(choice);
-          await page.waitForTimeout(900);
+          await page.waitForTimeout(1000);
           const image = await readSelectedGalleryImage(page);
           if (!image) {
             result.errors.push({ color: choice.name, error: "No loaded image found in the product gallery." });
@@ -215,7 +207,6 @@ async function extractProduct(browser, product) {
     result.status = "failed";
     result.errors.push({ error: error.message });
   }
-
   return result;
 }
 
@@ -223,8 +214,7 @@ async function main() {
   const args = argsOf(process.argv.slice(2));
   if (args.help) return help();
 
-  const raw = await fs.readFile(PRODUCTS_FILE, "utf8");
-  const data = JSON.parse(raw);
+  const data = JSON.parse(await fs.readFile(PRODUCTS_FILE, "utf8"));
   if (!Array.isArray(data.products)) throw new Error("products.json must contain a products array.");
 
   const selected = data.products.filter((product) =>
@@ -232,11 +222,7 @@ async function main() {
   );
   if (!selected.length) throw new Error("No products matched --product.");
 
-  const browser = await chromium.launch({
-    headless: !args.headed,
-    slowMo: Math.max(0, args.slowMo)
-  });
-
+  const browser = await chromium.launch({ headless: !args.headed, slowMo: Math.max(0, args.slowMo) });
   const report = {
     generated_at: new Date().toISOString(),
     source_version: data.version,
@@ -261,8 +247,8 @@ async function main() {
     const byUrl = new Map(report.results.map((item) => [item.url, item]));
     for (const product of data.products) {
       const extracted = byUrl.get(product.url);
-      // Preserve existing data if extraction failed or was skipped.
-      if (extracted && extracted.colors.length) product.color = extracted.colors;
+      // Never erase existing color data when extraction failed or was skipped.
+      if (extracted?.colors.length) product.color = extracted.colors;
     }
     await fs.writeFile(PRODUCTS_FILE, `${JSON.stringify(data, null, 2)}\n`, "utf8");
   }
