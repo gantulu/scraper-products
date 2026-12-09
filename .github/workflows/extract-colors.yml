@@ -39,8 +39,8 @@ jobs:
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Extract colors and update products.json
-        run: npm run extract:colors:write
+      - name: Extract iPhone Duo colors and update products.json
+        run: npm run extract:colors -- --write --product "iPhone Duo"
 
       - name: Upload extraction report
         if: always() && hashFiles('color-extraction-report.json') != ''
