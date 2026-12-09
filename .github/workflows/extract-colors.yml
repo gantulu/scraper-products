@@ -1,0 +1,65 @@
+name: Extract product colors
+
+on:
+  push:
+    branches:
+      - feat/color-extraction-workflow
+    paths:
+      - ".chatgpt/run-color-extraction"
+      - ".github/workflows/extract-colors.yml"
+      - "scripts/extract-colors.js"
+      - "package.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extract-colors-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: feat/color-extraction-workflow
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Extract colors and update products.json
+        run: npm run extract:colors:write
+
+      - name: Upload extraction report
+        if: always() && hashFiles('color-extraction-report.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: color-extraction-report
+          path: color-extraction-report.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Commit products.json when changed
+        run: |
+          if git diff --quiet -- products.json; then
+            echo "No products.json changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.json
+          git commit -m "chore: update product color mappings"
+          git push origin HEAD:feat/color-extraction-workflow
