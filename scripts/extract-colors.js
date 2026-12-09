@@ -90,7 +90,7 @@ async function readColorChoices(page, shopifyProduct) {
         (await root.getAttribute("data-value")) ||
         (await root.getAttribute("aria-label")) ||
         (await root.innerText().catch(() => ""))
-      );
+      ).replace(/^Color\\s+/i, "");
       if (name) candidates.push({ name, locator: root });
       continue;
     }
@@ -235,18 +235,21 @@ async function extractProduct(browser, product) {
           colorTextContext: colorIndex >= 0 ? bodyText.slice(Math.max(0, colorIndex - 180), colorIndex + 600) : null
         };
       });
-      if (!optionNames.some((name) => name.toLowerCase() === "color")) {
-        result.status = "skipped";
-        result.reason = "Shopify .js product data has no Color option; inspected page swatches and related product links.";
-        return result;
-      }
       await page.locator(COLOR_ROOT).first().waitFor({ state: "attached", timeout: 15000 });
       const choices = await readColorChoices(page, shopifyProduct);
 
       for (const choice of choices) {
         try {
           await clickColorChoice(choice);
-          await page.waitForTimeout(1000);
+          await page.waitForFunction(
+            (expected) => {
+              const current = document.querySelector(".color-name")?.textContent || "";
+              return current.toLowerCase().includes(expected.toLowerCase());
+            },
+            choice.name,
+            { timeout: 12000 }
+          );
+          await page.waitForTimeout(700);
           const image = await readSelectedGalleryImage(page);
           if (!image) {
             result.errors.push({ color: choice.name, error: "No loaded image found in the product gallery." });
