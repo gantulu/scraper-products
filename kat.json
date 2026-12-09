@@ -5,40 +5,49 @@
     "url_kategori": "https://www.machines.com.my/pages/mac",
     "products": [
       {
-        "name": "MacBook Pro with PROLED XDR Display",
-        "url": "https://www.machines.com.my/collections/macbook-pro"
+        "url": "https://www.machines.com.my/collections/macbook-pro",
+        "group": "MacBook Pro with PROLED XDR Display",
+        "colors": []
       },
       {
-        "name": "iMac",
-        "url": "https://www.machines.com.my/collections/imac"
+        "url": "https://www.machines.com.my/collections/imac",
+        "group": "iMac",
+        "colors": []
       },
       {
-        "name": "MacBook Pro",
-        "url": "https://www.machines.com.my/collections/macbook-pro"
+        "url": "https://www.machines.com.my/collections/macbook-pro",
+        "group": "MacBook Pro",
+        "colors": []
       },
       {
-        "name": "Mac Studio",
-        "url": "https://www.machines.com.my/collections/mac-studio"
+        "url": "https://www.machines.com.my/collections/mac-studio",
+        "group": "Mac Studio",
+        "colors": []
       },
       {
-        "name": "Mac mini",
-        "url": "https://www.machines.com.my/collections/mac-mini"
+        "url": "https://www.machines.com.my/collections/mac-mini",
+        "group": "Mac mini",
+        "colors": []
       },
       {
-        "name": "MacBook Neo",
-        "url": "https://www.machines.com.my/collections/macbook-neo"
+        "url": "https://www.machines.com.my/collections/macbook-neo",
+        "group": "MacBook Neo",
+        "colors": []
       },
       {
-        "name": "MacBook Air",
-        "url": "https://www.machines.com.my/collections/macbook-air"
+        "url": "https://www.machines.com.my/collections/macbook-air",
+        "group": "MacBook Air",
+        "colors": []
       },
       {
-        "name": "Studio Display",
-        "url": "https://www.machines.com.my/collections/studio-display"
+        "url": "https://www.machines.com.my/collections/studio-display",
+        "group": "Studio Display",
+        "colors": []
       },
       {
-        "name": "Mac Accessories",
-        "url": "https://www.machines.com.my/collections/mac-accessories"
+        "url": "https://www.machines.com.my/collections/mac-accessories",
+        "group": "Mac Accessories",
+        "colors": []
       }
     ]
   },
@@ -48,28 +57,34 @@
     "url_kategori": "https://www.machines.com.my/pages/ipad",
     "products": [
       {
-        "name": "iPad mini A20 Pro",
-        "url": "https://www.machines.com.my/collections/ipad-mini"
+        "url": "https://www.machines.com.my/collections/ipad-mini",
+        "group": "iPad mini A20 Pro",
+        "colors": []
       },
       {
-        "name": "iPad Pro",
-        "url": "https://www.machines.com.my/collections/ipad-pro"
+        "url": "https://www.machines.com.my/collections/ipad-pro",
+        "group": "iPad Pro",
+        "colors": []
       },
       {
-        "name": "iPad Air",
-        "url": "https://www.machines.com.my/collections/ipad-air"
+        "url": "https://www.machines.com.my/collections/ipad-air",
+        "group": "iPad Air",
+        "colors": []
       },
       {
-        "name": "iPad",
-        "url": "https://www.machines.com.my/collections/ipad"
+        "url": "https://www.machines.com.my/collections/ipad",
+        "group": "iPad",
+        "colors": []
       },
       {
-        "name": "iPad mini",
-        "url": "https://www.machines.com.my/collections/ipad-mini"
+        "url": "https://www.machines.com.my/collections/ipad-mini",
+        "group": "iPad mini",
+        "colors": []
       },
       {
-        "name": "iPad Accessories",
-        "url": "https://www.machines.com.my/collections/ipad-accessories"
+        "url": "https://www.machines.com.my/collections/ipad-accessories",
+        "group": "iPad Accessories",
+        "colors": []
       }
     ]
   },
@@ -79,48 +94,59 @@
     "url_kategori": "https://www.machines.com.my/pages/iphone",
     "products": [
       {
-        "name": "iPhone Duo",
-        "url": "https://www.machines.com.my/collections/iphone-duo"
+        "url": "https://www.machines.com.my/collections/iphone-duo",
+        "group": "iPhone Duo",
+        "colors": []
       },
       {
-        "name": "iPhone 18 Pro",
-        "url": "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a"
+        "url": "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
+        "group": "iPhone 18 Pro",
+        "colors": []
       },
       {
-        "name": "iPhone Duo",
-        "url": "https://www.machines.com.my/collections/iphone-duo"
+        "url": "https://www.machines.com.my/collections/iphone-duo",
+        "group": "iPhone Duo",
+        "colors": []
       },
       {
-        "name": "iPhone 17",
-        "url": "https://www.machines.com.my/collections/iphone-17"
+        "url": "https://www.machines.com.my/collections/iphone-17",
+        "group": "iPhone 17",
+        "colors": []
       },
       {
-        "name": "iPhone 17 Pro",
-        "url": "https://www.machines.com.my/collections/iphone-17-pro"
+        "url": "https://www.machines.com.my/collections/iphone-17-pro",
+        "group": "iPhone 17 Pro",
+        "colors": []
       },
       {
-        "name": "iPhone 17e",
-        "url": "https://www.machines.com.my/collections/iphone17e"
+        "url": "https://www.machines.com.my/collections/iphone17e",
+        "group": "iPhone 17e",
+        "colors": []
       },
       {
-        "name": "iPhone Air",
-        "url": "https://www.machines.com.my/collections/iphone-air"
+        "url": "https://www.machines.com.my/collections/iphone-air",
+        "group": "iPhone Air",
+        "colors": []
       },
       {
-        "name": "iPhone 16",
-        "url": "https://www.machines.com.my/collections/iphone-16"
+        "url": "https://www.machines.com.my/collections/iphone-16",
+        "group": "iPhone 16",
+        "colors": []
       },
       {
-        "name": "iPhone 15 Pro",
-        "url": "https://www.machines.com.my/collections/iphone-15-pro"
+        "url": "https://www.machines.com.my/collections/iphone-15-pro",
+        "group": "iPhone 15 Pro",
+        "colors": []
       },
       {
-        "name": "iPhone 15",
-        "url": "https://www.machines.com.my/collections/iphone-15"
+        "url": "https://www.machines.com.my/collections/iphone-15",
+        "group": "iPhone 15",
+        "colors": []
       },
       {
-        "name": "iPhone Accessories",
-        "url": "https://www.machines.com.my/collections/iphone-accessories"
+        "url": "https://www.machines.com.my/collections/iphone-accessories",
+        "group": "iPhone Accessories",
+        "colors": []
       }
     ]
   },
@@ -130,32 +156,39 @@
     "url_kategori": "https://www.machines.com.my/pages/apple-watch",
     "products": [
       {
-        "name": "Apple Watch Ultra 4",
-        "url": "https://www.machines.com.my/collections/apple-watch-ultra-4"
+        "url": "https://www.machines.com.my/collections/apple-watch-ultra-4",
+        "group": "Apple Watch Ultra 4",
+        "colors": []
       },
       {
-        "name": "Apple Watch Series 12",
-        "url": "https://www.machines.com.my/collections/apple-watch-series-12"
+        "url": "https://www.machines.com.my/collections/apple-watch-series-12",
+        "group": "Apple Watch Series 12",
+        "colors": []
       },
       {
-        "name": "Apple Watch Series 11",
-        "url": "https://www.machines.com.my/collections/apple-watch-series-11"
+        "url": "https://www.machines.com.my/collections/apple-watch-series-11",
+        "group": "Apple Watch Series 11",
+        "colors": []
       },
       {
-        "name": "Apple Watch Series 9",
-        "url": "https://www.machines.com.my/collections/apple-watch-series-9"
+        "url": "https://www.machines.com.my/collections/apple-watch-series-9",
+        "group": "Apple Watch Series 9",
+        "colors": []
       },
       {
-        "name": "Apple Watch SE 3",
-        "url": "https://www.machines.com.my/collections/apple-watch-se"
+        "url": "https://www.machines.com.my/collections/apple-watch-se",
+        "group": "Apple Watch SE 3",
+        "colors": []
       },
       {
-        "name": "Apple Watch SE 2",
-        "url": "https://www.machines.com.my/collections/apple-watch-se-2nd-gen"
+        "url": "https://www.machines.com.my/collections/apple-watch-se-2nd-gen",
+        "group": "Apple Watch SE 2",
+        "colors": []
       },
       {
-        "name": "Apple Watch Accessories",
-        "url": "https://www.machines.com.my/collections/apple-watch-accessories"
+        "url": "https://www.machines.com.my/collections/apple-watch-accessories",
+        "group": "Apple Watch Accessories",
+        "colors": []
       }
     ]
   },
@@ -165,28 +198,34 @@
     "url_kategori": "https://www.machines.com.my/pages/music",
     "products": [
       {
-        "name": "AirPods 5",
-        "url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a"
+        "url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a",
+        "group": "AirPods 5",
+        "colors": []
       },
       {
-        "name": "AirPods Pro 3",
-        "url": "https://www.machines.com.my/collections/airpods-pro-3"
+        "url": "https://www.machines.com.my/collections/airpods-pro-3",
+        "group": "AirPods Pro 3",
+        "colors": []
       },
       {
-        "name": "AirPods Max",
-        "url": "https://www.machines.com.my/products/airpods-max-sky-blue"
+        "url": "https://www.machines.com.my/products/airpods-max-sky-blue",
+        "group": "AirPods Max",
+        "colors": []
       },
       {
-        "name": "AirPods",
-        "url": "https://www.machines.com.my/collections/airpods"
+        "url": "https://www.machines.com.my/collections/airpods",
+        "group": "AirPods",
+        "colors": []
       },
       {
-        "name": "Beats",
-        "url": "https://www.machines.com.my/collections/beats"
+        "url": "https://www.machines.com.my/collections/beats",
+        "group": "Beats",
+        "colors": []
       },
       {
-        "name": "Music Accessories",
-        "url": "https://www.machines.com.my/collections/music-accessories"
+        "url": "https://www.machines.com.my/collections/music-accessories",
+        "group": "Music Accessories",
+        "colors": []
       }
     ]
   },
@@ -196,32 +235,39 @@
     "url_kategori": "https://www.machines.com.my/pages/apple-accessories",
     "products": [
       {
-        "name": "Mac Accessories",
-        "url": "https://www.machines.com.my/collections/mac-accessories"
+        "url": "https://www.machines.com.my/collections/mac-accessories",
+        "group": "Mac Accessories",
+        "colors": []
       },
       {
-        "name": "iPad Accessories",
-        "url": "https://www.machines.com.my/collections/ipad-accessories"
+        "url": "https://www.machines.com.my/collections/ipad-accessories",
+        "group": "iPad Accessories",
+        "colors": []
       },
       {
-        "name": "iPhone Accessories",
-        "url": "https://www.machines.com.my/collections/iphone-accessories"
+        "url": "https://www.machines.com.my/collections/iphone-accessories",
+        "group": "iPhone Accessories",
+        "colors": []
       },
       {
-        "name": "Apple Watch Accessories",
-        "url": "https://www.machines.com.my/collections/apple-watch-accessories"
+        "url": "https://www.machines.com.my/collections/apple-watch-accessories",
+        "group": "Apple Watch Accessories",
+        "colors": []
       },
       {
-        "name": "Music Accessories",
-        "url": "https://www.machines.com.my/collections/music-accessories"
+        "url": "https://www.machines.com.my/collections/music-accessories",
+        "group": "Music Accessories",
+        "colors": []
       },
       {
-        "name": "Apple TV Accessories",
-        "url": "https://www.machines.com.my/collections/apple-tv-accessories"
+        "url": "https://www.machines.com.my/collections/apple-tv-accessories",
+        "group": "Apple TV Accessories",
+        "colors": []
       },
       {
-        "name": "AirTag Accessories",
-        "url": "https://www.machines.com.my/collections/airtag-accessories"
+        "url": "https://www.machines.com.my/collections/airtag-accessories",
+        "group": "AirTag Accessories",
+        "colors": []
       }
     ]
   }
