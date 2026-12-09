@@ -195,15 +195,51 @@ async function extractProduct(browser, product) {
       image_sample: Array.isArray(shopifyProduct.images) ? shopifyProduct.images.slice(0, 5) : null
     };
     const optionNames = (Array.isArray(rawOptions) ? rawOptions : []).map(optionName);
-    if (!optionNames.some((name) => name.toLowerCase() === "color")) {
-      result.status = "skipped";
-      result.reason = "Shopify .js product data has no Color option.";
-      return result;
-    }
-
     const page = await browser.newPage();
     try {
       await page.goto(product.url, { waitUntil: "domcontentloaded", timeout: 45000 });
+      result.page_debug = await page.evaluate(() => {
+        const visible = (el) => Boolean(el.getClientRects().length);
+        const productLinks = [...document.querySelectorAll('a[href*="/products/"]')]
+          .filter(visible)
+          .map((el) => ({
+            text: (el.innerText || "").trim().replace(/\\s+/g, " ").slice(0, 100),
+            aria: el.getAttribute("aria-label"),
+            title: el.getAttribute("title"),
+            href: el.href
+          }))
+          .filter((item) => item.href && !item.href.includes("/products/") === false)
+          .slice(0, 80);
+        const candidates = [...document.querySelectorAll(
+          '[class*="swatch" i], [class*="color" i], [data-option], [data-value], [aria-label]'
+        )]
+          .filter(visible)
+          .map((el) => ({
+            tag: el.tagName.toLowerCase(),
+            class: typeof el.className === "string" ? el.className.slice(0, 160) : "",
+            text: (el.innerText || "").trim().replace(/\\s+/g, " ").slice(0, 80),
+            aria: el.getAttribute("aria-label"),
+            title: el.getAttribute("title"),
+            dataOption: el.getAttribute("data-option"),
+            dataValue: el.getAttribute("data-value"),
+            href: el.closest("a")?.href || null
+          }))
+          .filter((item) => item.text || item.aria || item.title || item.dataOption || item.dataValue || item.href)
+          .slice(0, 120);
+        const bodyText = (document.body?.innerText || "").replace(/\\s+/g, " ");
+        const colorIndex = bodyText.toLowerCase().indexOf("color");
+        return {
+          documentTitle: document.title,
+          productLinks,
+          colorRelatedElements: candidates,
+          colorTextContext: colorIndex >= 0 ? bodyText.slice(Math.max(0, colorIndex - 180), colorIndex + 600) : null
+        };
+      });
+      if (!optionNames.some((name) => name.toLowerCase() === "color")) {
+        result.status = "skipped";
+        result.reason = "Shopify .js product data has no Color option; inspected page swatches and related product links.";
+        return result;
+      }
       await page.locator(COLOR_ROOT).first().waitFor({ state: "attached", timeout: 15000 });
       const choices = await readColorChoices(page, shopifyProduct);
 
