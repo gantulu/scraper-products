@@ -1,0 +1,2461 @@
+{
+  "categories": [
+    {
+      "kategori_id": "mac",
+      "url_kategori": "https://www.machines.com.my/pages/mac",
+      "collection": [
+        {
+          "url": "https://www.machines.com.my/collections/imac",
+          "products": [
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335504_m_jpeg_1_1500x.jpg?v=1793107485",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Blue",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335465_m_jpeg_1_1500x.jpg?v=1793107487",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Purple",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335482_m_jpeg_1_1500x.jpg?v=1793107374",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Pink",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335513_m_jpeg_1_1500x.jpg?v=1793107495",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Orange",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335411_m_jpeg_1_1500x.jpg?v=1793107620",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Yellow",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335433_m_jpeg_1_1500x.jpg?v=1793107541",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Green",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335449_m_jpeg_1_1500x.jpg?v=1793107425",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m6",
+              "color": "Silver",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh084zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Purple_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312805",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Purple",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Pink_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312710",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Pink",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312681",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Blue",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Green_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312651",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Green",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Orange_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312836",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Orange",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Silver_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312591",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/iMac_M4_Chip_2-port_24-in_Yellow_PDP_Image_Position_1__WWEN_1500x.jpg?v=1730312619",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m4",
+              "color": "Yellow",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_2-ports_Green_PDP_Image_Position_1__global_1500x.jpg?v=1705411038",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Green",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_2-ports_Blue_PDP_Image_Position_1__global_1500x.jpg?v=1705410932",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Blue",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_4-ports_Yellow_PDP_Image_Position_1__GBEN_1500x.jpg?v=1705410705",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Yellow",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global_1500x.jpg?v=1705411005",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Pink",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_1500x.jpg?v=1705410762",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_4-ports_Orange_PDP_Image_Position_1__GBEN_b1709bc2-43f0-4b8b-abb6-c9fce467bb76_1500x.jpg?v=1705410798",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Orange",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            },
+            {
+              "name": "24-inch iMac with Retina 4.5K display M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/iMac_M3_4-ports_Purple_PDP_Image_Position_1__GBEN_bff68685-e5b4-4657-909c-355ec09c1c90_1500x.jpg?v=1705410863",
+              "group": "apl-ps-24-inch-imac-with-retina-4-5k-display-m3",
+              "color": "Purple",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a.js",
+              "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrc3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/macbook-pro",
+          "products": [
+            {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d_1500x.jpg?v=1793208553",
+              "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-pro",
+              "color": "Silver",
+              "price": 11999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335075_m_jpeg_1_1500x.jpg?v=1793208471",
+              "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-pro",
+              "color": "Space Black",
+              "price": 11999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335002_m_jpeg_1_41b33377-afd4-4f31-8750-7ec1e5953196_1500x.jpg?v=1793208495",
+              "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-pro",
+              "color": "Silver",
+              "price": 14499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335059_m_jpeg_1_1500x.jpg?v=1793208444",
+              "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-pro",
+              "color": "Space Black",
+              "price": 14499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335020_m_jpeg_1_1500x.jpg?v=1793208512",
+              "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-max",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2j4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2j4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro with PROLED XDR Display M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335047_m_jpeg_1_1500x.jpg?v=1793208535",
+              "group": "apl-ps-14-inch-macbook-pro-with-proled-xdr-display-m5-max",
+              "color": "Space Black",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2j4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2j4zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335084_m_jpeg_1_e8ef1d05-79db-4a8a-a7cf-fbf853c9e21a_1500x.jpg?v=1793208556",
+              "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-max",
+              "color": "Silver",
+              "price": 20499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro with PROLED XDR Display M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335029_m_jpeg_1_1500x.jpg?v=1793208477",
+              "group": "apl-ps-16-inch-macbook-pro-with-proled-xdr-display-m5-max",
+              "color": "Space Black",
+              "price": 20499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335685_m_jpeg_1_1500x.jpg?v=1793107452",
+              "group": "apl-ps-14-inch-macbook-pro-m6",
+              "color": "Silver",
+              "price": 8299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517_1500x.jpg?v=1793107596",
+              "group": "apl-ps-14-inch-macbook-pro-m6",
+              "color": "Space Black",
+              "price": 8299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250382_m_jpeg_1_e745e429-ecc2-42cf-8f56-2bd70a626fe2_1500x.jpg?v=1772558402",
+              "group": "apl-ps-16-inch-macbook-pro-m5-pro",
+              "color": "Silver",
+              "price": 12499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-pro-mgea4zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-pro-mgea4zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250391_m_jpeg_1_b81b4769-3736-4cc8-8abb-83ab4f41efbe_1500x.jpg?v=1772558440",
+              "group": "apl-ps-16-inch-macbook-pro-m5-pro",
+              "color": "Space Black",
+              "price": 12499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-pro-mgea4zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-pro-mgea4zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db_1500x.jpg?v=1772558399",
+              "group": "apl-ps-16-inch-macbook-pro-m5-max",
+              "color": "Silver",
+              "price": 18499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mged4zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mged4zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250373_m_jpeg_1_bb4e1ff4-13d2-46ef-af25-433d901ea1a5_1500x.jpg?v=1772558401",
+              "group": "apl-ps-16-inch-macbook-pro-m5-max",
+              "color": "Space Black",
+              "price": 18499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mged4zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mged4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544_1500x.jpg?v=1772558400",
+              "group": "apl-ps-14-inch-macbook-pro-m5-pro",
+              "color": "Space Black",
+              "price": 10299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mgdn4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mgdn4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250346_m_jpeg_1_1500x.jpg?v=1772558374",
+              "group": "apl-ps-14-inch-macbook-pro-m5-pro",
+              "color": "Silver",
+              "price": 10299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mgdn4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mgdn4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250337_m_jpeg_1_1500x.jpg?v=1772558335",
+              "group": "apl-ps-14-inch-macbook-pro-m5-max",
+              "color": "Space Black",
+              "price": 17599,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-max-mgdq4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-max-mgdq4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M5 Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250328_m_jpeg_1_1500x.jpg?v=1772558423",
+              "group": "apl-ps-14-inch-macbook-pro-m5-max",
+              "color": "Silver",
+              "price": 17599,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-max-mgdq4zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-max-mgdq4zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18277036_m_jpeg_1_1500x.jpg?v=1760537588",
+              "group": "apl-ps-14-inch-macbook-pro-m5",
+              "color": "Space Black",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-mde44zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-mde44zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18277027_m_jpeg_1_1500x.jpg?v=1760537578",
+              "group": "apl-ps-14-inch-macbook-pro-m5",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-mde44zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-mde44zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7_1500x.jpg?v=1705410350",
+              "group": "apl-ps-14-inch-macbook-pro-m3",
+              "color": "Space Grey",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M3",
+              "image": "https://www.machines.com.my/cdn/shop/products/Macbook_Pro_M3_Silver_PDP_Image_Position_1__GBEN_b1fc2198-cd93-436e-af5b-cd1259f160eb_1500x.jpg?v=1705410314",
+              "group": "apl-ps-14-inch-macbook-pro-m3",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro M3 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406_1500x.jpg?v=1705411344",
+              "group": "apl-ps-16-inch-macbook-pro-m3-pro",
+              "color": "Space Black",
+              "price": 8999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a"
+            },
+            {
+              "name": "16-inch MacBook Pro M3 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_16_in_M3_Pro_Max_Silver_PDP_Image_Position_1__GBEN_1500x.jpg?v=1705411478",
+              "group": "apl-ps-16-inch-macbook-pro-m3-pro",
+              "color": "Silver",
+              "price": 8999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a.js",
+              "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M3 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_14_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_07888433-c004-4451-96b6-dbdbe5b4beb1_1500x.jpg?v=1705411376",
+              "group": "apl-ps-14-inch-macbook-pro-m3-pro",
+              "color": "Space Black",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-pro-mrx33zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-pro-mrx33zp-a"
+            },
+            {
+              "name": "14-inch MacBook Pro M3 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Pro_14_in_M3_Pro_Max_Silver_PDP_Image_Position_1__GBEN_6000f139-c833-4946-9d0a-18bc1f3cd689_1500x.jpg?v=1705411244",
+              "group": "apl-ps-14-inch-macbook-pro-m3-pro",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-pro-mrx33zp-a.js",
+              "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-pro-mrx33zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/mac-studio",
+          "products": [
+            {
+              "name": "Mac Studio (2026)",
+              "image": "https://www.machines.com.my/cdn/shop/files/Mac_studio_m5max_a_1500x.webp?v=1787726845",
+              "group": "apl_ps_mac-studio-2026",
+              "color": null,
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/mac-studio-mhl64zp-a.js",
+              "url": "https://www.machines.com.my/products/mac-studio-mhl64zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/mac-mini",
+          "products": [
+            {
+              "name": "Mac mini M5 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/MAC_mini_M5_pro_1500x.webp?v=1787896175",
+              "group": "apl-ps-mac-mini-m5-pro",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/mac-mini-m5-pro-mhqn4zp-a.js",
+              "url": "https://www.machines.com.my/products/mac-mini-m5-pro-mhqn4zp-a"
+            },
+            {
+              "name": "Mac mini M6",
+              "image": "https://www.machines.com.my/cdn/shop/files/MAC_mini_M6_1500x.webp?v=1787895966",
+              "group": "apl-ps-mac-mini-m6",
+              "color": "Silver",
+              "price": 3799,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/mac-mini-m6-mhqk4zp-a.js",
+              "url": "https://www.machines.com.my/products/mac-mini-m6-mhqk4zp-a"
+            },
+            {
+              "name": "Mac mini M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/Mac_mini_with_M4_Silver_PDP_Image_Position_1__WWEN_1f5ff779-bfbc-4a3b-835b-664d88149bee_1500x.jpg?v=1730310430",
+              "group": "apl-ps-mac-mini-m4",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/mac-mini-m4-mu9d3zp-a.js",
+              "url": "https://www.machines.com.my/products/mac-mini-m4-mu9d3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/macbook-neo",
+          "products": [
+            {
+              "name": "13-inch MacBook Neo",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298126_m_jpeg_1_1500x.jpg?v=1772637565",
+              "group": "apl-ps-13-inch-macbook-neo",
+              "color": "Blush",
+              "price": 2999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Neo",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298146_m_jpeg_1_1500x.jpg?v=1772637563",
+              "group": "apl-ps-13-inch-macbook-neo",
+              "color": "Citrus",
+              "price": 2999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Neo",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298204_m_jpeg_1_1500x.jpg?v=1772637556",
+              "group": "apl-ps-13-inch-macbook-neo",
+              "color": "Indigo",
+              "price": 2999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Neo",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19298226_m_jpeg_1_1500x.jpg?v=1772637570",
+              "group": "apl-ps-13-inch-macbook-neo",
+              "color": "Silver",
+              "price": 2999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhff4zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/macbook-air",
+          "products": [
+            {
+              "name": "15-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250173_m_jpeg_1_f9ee6311-2862-46fa-b8c6-d460975dc6cc_1500x.jpg?v=1772558396",
+              "group": "apl-ps-15-inch-macbook-air-m5",
+              "color": "Starlight",
+              "price": 5799,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250164_m_jpeg_1_873bb3da-f18c-4ca4-b9bf-9dd8b007490a_1500x.jpg?v=1772558372",
+              "group": "apl-ps-15-inch-macbook-air-m5",
+              "color": "Sky Blue",
+              "price": 5799,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250155_m_jpeg_1_e16cba5f-46cc-4940-9134-11cc23250a83_1500x.jpg?v=1772558398",
+              "group": "apl-ps-15-inch-macbook-air-m5",
+              "color": "Silver",
+              "price": 5799,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08_1500x.jpg?v=1772558419",
+              "group": "apl-ps-15-inch-macbook-air-m5",
+              "color": "Midnight",
+              "price": 5799,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvd4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c_1500x.jpg?v=1772558406",
+              "group": "apl-ps-13-inch-macbook-air-m5",
+              "color": "Starlight",
+              "price": 4999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250128_m_jpeg_1_05cfb398-34fd-4622-bacc-8bb5bb94455a_1500x.jpg?v=1772558425",
+              "group": "apl-ps-13-inch-macbook-air-m5",
+              "color": "Sky Blue",
+              "price": 4999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250119_m_jpeg_1_20024840-9efc-4044-842e-53948efbbf31_1500x.jpg?v=1772558407",
+              "group": "apl-ps-13-inch-macbook-air-m5",
+              "color": "Silver",
+              "price": 4999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a"
+            },
+            {
+              "name": "13-inch MacBook Air M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19250110_m_jpeg_1_1500x.jpg?v=1772558312",
+              "group": "apl-ps-13-inch-macbook-air-m5",
+              "color": "Midnight",
+              "price": 4999,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Midnight_PDP_Image_Position_1__GBEN_609d8897-f564-4939-8cfc-476b5f3869a3_1500x.jpg?v=1709592749",
+              "group": "apl-ps-15-inch-macbook-air-m3",
+              "color": "Midnight",
+              "price": 5299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Starlight_PDP_Image_Position_1__GBEN_afdee6d2-6d1d-4f74-abd2-cc7b7a2bad3a_1500x.jpg?v=1709592697",
+              "group": "apl-ps-15-inch-macbook-air-m3",
+              "color": "Starlight",
+              "price": 5299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_1500x.jpg?v=1709592671",
+              "group": "apl-ps-15-inch-macbook-air-m3",
+              "color": "Space Gray",
+              "price": 5299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/MacBook_Air_15_in_M3_Silver_PDP_Image_Position_1__GBEN_516aa240-9bb7-462a-8842-c3a0bf5ef771_1500x.jpg?v=1709592644",
+              "group": "apl-ps-15-inch-macbook-air-m3",
+              "color": "Silver",
+              "price": 5299,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mryt3zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M2",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Air_15-in_M2_Midnight_PDP_Image_Position_1__global_2bd26923-1949-46bf-a486-78773e3f136a_1500x.jpg?v=1705597648",
+              "group": "apl-ps-15-inch-macbook-air-m2",
+              "color": "Midnight",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mqku3zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mqku3zp-a"
+            },
+            {
+              "name": "15-inch MacBook Air M2",
+              "image": "https://www.machines.com.my/cdn/shop/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132_1500x.jpg?v=1705597686",
+              "group": "apl-ps-15-inch-macbook-air-m2",
+              "color": "Starlight",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/15-inch-macbook-air-mqku3zp-a.js",
+              "url": "https://www.machines.com.my/products/15-inch-macbook-air-mqku3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/studio-display",
+          "products": [
+            {
+              "name": "Studio Display",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270972_m_jpeg_1_593653a9-0b0d-4a9c-b930-06b460c165d6_1500x.jpg?v=1772558408",
+              "group": "machines_studio-display-2026",
+              "color": "Standard glass",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/studio-display-standard-glass-tilt-adjustable-stand-mfey4zp-a.js",
+              "url": "https://www.machines.com.my/products/studio-display-standard-glass-tilt-adjustable-stand-mfey4zp-a"
+            },
+            {
+              "name": "Studio Display",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270972_m_jpeg_1_1500x.jpg?v=1772558340",
+              "group": "machines_studio-display-2026",
+              "color": "Nano-texture glass",
+              "price": 6499,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/studio-display-standard-glass-tilt-adjustable-stand-mfey4zp-a.js",
+              "url": "https://www.machines.com.my/products/studio-display-standard-glass-tilt-adjustable-stand-mfey4zp-a"
+            },
+            {
+              "name": "Studio Display XDR",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270981_m_jpeg_1_1500x.jpg?v=1772558316",
+              "group": "machines_studio-display-xdr-2026",
+              "color": "Standard glass",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-tilt-and-height-adjustable-stand-mfel4zp-a.js",
+              "url": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-tilt-and-height-adjustable-stand-mfel4zp-a"
+            },
+            {
+              "name": "Studio Display XDR",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19270981_m_jpeg_1_5e752684-f77d-4865-a610-7d00e9b5536d_1500x.jpg?v=1772558375",
+              "group": "machines_studio-display-xdr-2026",
+              "color": "Nano-texture glass",
+              "price": null,
+              "size": null,
+              "product_type": "mac",
+              "shopify_api": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-tilt-and-height-adjustable-stand-mfel4zp-a.js",
+              "url": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-tilt-and-height-adjustable-stand-mfel4zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/mac-accessories",
+          "products": [],
+          "is_collection": true
+        }
+      ]
+    },
+    {
+      "kategori_id": "ipad",
+      "url_kategori": "https://www.machines.com.my/pages/ipad",
+      "collection": [
+        {
+          "url": "https://www.machines.com.my/collections/ipad-pro",
+          "products": [
+            {
+              "name": "11-inch iPad Pro M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291492_m_jpeg_1_1500x.jpg?v=1760537573",
+              "group": "apl-ps-11-inch-ipad-pro-m5",
+              "color": "Space Black",
+              "price": 5499,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-mdwk4zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-mdwk4zp-a"
+            },
+            {
+              "name": "11-inch iPad Pro M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291465_m_jpeg_1_1500x.jpg?v=1760537575",
+              "group": "apl-ps-11-inch-ipad-pro-m5",
+              "color": "Silver",
+              "price": 5499,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-mdwk4zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-mdwk4zp-a"
+            },
+            {
+              "name": "13-inch iPad Pro M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291528_m_jpeg_1_4b33b1ce-2acd-4812-87e2-2f82299ffb7e_1500x.jpg?v=1760537610",
+              "group": "apl-ps-13-inch-ipad-pro-m5",
+              "color": "Space Black",
+              "price": 6799,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyj4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyj4zp-a"
+            },
+            {
+              "name": "13-inch iPad Pro M5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18291501_m_jpeg_1_1500x.jpg?v=1760537573",
+              "group": "apl-ps-13-inch-ipad-pro-m5",
+              "color": "Silver",
+              "price": 6799,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyj4zp-a.js",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyj4zp-a"
+            },
+            {
+              "name": "2022 12.9-inch iPad Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Space_Gray_PDP_Image_Position-1a__SG_c19f6723-2df4-43d6-9ecd-49eec8274e31_1500x.jpg?v=1705417710",
+              "group": "apl-ps-2022-12-9-inch-ipad-pro-6th-generation",
+              "color": "Space Grey",
+              "price": 4449,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxq3zp-a.js",
+              "url": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxq3zp-a"
+            },
+            {
+              "name": "2022 12.9-inch iPad Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_bde06bf0-dd51-40c6-9e31-a6a8d135a064_1500x.jpg?v=1705418088",
+              "group": "apl-ps-2022-12-9-inch-ipad-pro-6th-generation",
+              "color": "Silver",
+              "price": 4449,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxq3zp-a.js",
+              "url": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxq3zp-a"
+            },
+            {
+              "name": "2022 11-inch iPad Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Wi-Fi_11_in_4th_Gen_Space_Gray_PDP_Image_Position-1a__SG_e8ab2608-99b9-4d1a-ae4b-26aef558bbbd_1500x.jpg?v=1705419181",
+              "group": "apl-ps-2022-11-inch-ipad-pro-4th-generation",
+              "color": "Space Grey",
+              "price": 4449,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnxh3zp-a.js",
+              "url": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnxh3zp-a"
+            },
+            {
+              "name": "2022 11-inch iPad Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPad_Pro_Cellular_11_in_4th_Gen_Silver_PDP_Image_5G_Position-1a__SG_b34e8f97-699d-4442-9be8-f7e51c1e65f5_1500x.jpg?v=1705417650",
+              "group": "apl-ps-2022-11-inch-ipad-pro-4th-generation",
+              "color": "Silver",
+              "price": 4449,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnxh3zp-a.js",
+              "url": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnxh3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/ipad-air",
+          "products": [
+            {
+              "name": "13-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241582_m_jpeg_1_dc5bdc30-9482-46c7-bcb1-69785e5f679f_1500x.jpg?v=1772476503",
+              "group": "apl-ps-13-inch-ipad-air-m4",
+              "color": "Starlight",
+              "price": 3799,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "13-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241572_m_jpeg_1_2a49183a-4026-4ce7-9a11-9f0b9e273590_1500x.jpg?v=1772476511",
+              "group": "apl-ps-13-inch-ipad-air-m4",
+              "color": "Space Grey",
+              "price": 3799,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "13-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241562_m_jpeg_1_2c360674-e4bb-48bc-944e-c37735f6e84e_1500x.jpg?v=1772476371",
+              "group": "apl-ps-13-inch-ipad-air-m4",
+              "color": "Purple",
+              "price": 3799,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "13-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241552_m_jpeg_1_1500x.jpg?v=1772476386",
+              "group": "apl-ps-13-inch-ipad-air-m4",
+              "color": "Blue",
+              "price": 3799,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/13-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "11-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241498_m_jpeg_1_0b3de2e3-4fe0-4230-a43d-4823514ffa5e_1500x.jpg?v=1772476458",
+              "group": "apl-ps-11-inch-ipad-air-m4",
+              "color": "Starlight",
+              "price": 2899,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "11-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241488_m_jpeg_1_1500x.jpg?v=1772476354",
+              "group": "apl-ps-11-inch-ipad-air-m4",
+              "color": "Space Grey",
+              "price": 2899,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "11-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241478_m_jpeg_1_d2269459-802f-482f-a1ed-f8460494700b_1500x.jpg?v=1772476509",
+              "group": "apl-ps-11-inch-ipad-air-m4",
+              "color": "Purple",
+              "price": 2899,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "11-inch iPad Air M4",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19241468_m_jpeg_1_51bdf810-232e-4a18-9bc8-8481ab925e96_1500x.jpg?v=1772476409",
+              "group": "apl-ps-11-inch-ipad-air-m4",
+              "color": "Blue",
+              "price": 2899,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-wi-fi-128gb-blue-m4"
+            },
+            {
+              "name": "11-inch iPad Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16746039_a892a819-b9f3-4685-9547-962a93469583_1500x.jpg?v=1741311301",
+              "group": "apl-ps-11-inch-ipad-air-m3",
+              "color": "Space Gray",
+              "price": null,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16746019_20973e02-4598-45ed-b067-41c23ae3acb8_1500x.jpg?v=1741311276",
+              "group": "apl-ps-11-inch-ipad-air-m3",
+              "color": "Blue",
+              "price": null,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16746029_057b11ec-eb39-48d8-9a1e-fe3ee2df2afa_1500x.jpg?v=1741311253",
+              "group": "apl-ps-11-inch-ipad-air-m3",
+              "color": "Purple",
+              "price": null,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M3",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16746049_7b8bb662-9d61-43e3-8cf2-a4900b09bbd3_1500x.jpg?v=1741311290",
+              "group": "apl-ps-11-inch-ipad-air-m3",
+              "color": "Starlight",
+              "price": null,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mca04zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M2",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Space_Gray_PDP_Image_Position_1a__GBEN_7bcfdcf6-7e68-437b-aa1c-c41e49550b04_1500x.jpg?v=1716470499",
+              "group": "apl-ps-11-inch-ipad-air-m2",
+              "color": "Space Grey",
+              "price": 4099,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M2",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Blue_PDP_Image_Position_1a__GBEN_ca135b41-9aa0-4955-8b55-f2220035eb44_1500x.jpg?v=1716470545",
+              "group": "apl-ps-11-inch-ipad-air-m2",
+              "color": "Blue",
+              "price": 4099,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M2",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Purple_PDP_Image_Position_1a__GBEN_91562b56-459b-424b-ac3b-5e3d63d4acd6_1500x.jpg?v=1716470682",
+              "group": "apl-ps-11-inch-ipad-air-m2",
+              "color": "Purple",
+              "price": 4099,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a"
+            },
+            {
+              "name": "11-inch iPad Air M2",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_Air_11_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_76ffac3c-d365-43a7-bed3-2262260163ad_1500x.jpg?v=1716470451",
+              "group": "apl-ps-11-inch-ipad-air-m2",
+              "color": "Starlight",
+              "price": 4099,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a.js",
+              "url": "https://www.machines.com.my/products/11-inch-ipad-air-m2-muwr3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/ipad",
+          "products": [
+            {
+              "name": "2025 iPad",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744976_1e07ef60-14c6-494c-ab40-6ac247f3f05e_1500x.jpg?v=1741310934",
+              "group": "apl-ps-2025-ipad-a16",
+              "color": "Blue",
+              "price": 2049,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a.js",
+              "url": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a"
+            },
+            {
+              "name": "2025 iPad",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744984_1500x.jpg?v=1741310890",
+              "group": "apl-ps-2025-ipad-a16",
+              "color": "Pink",
+              "price": 2049,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a.js",
+              "url": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a"
+            },
+            {
+              "name": "2025 iPad",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16745000_40a0106a-ea08-4f31-bd52-100d788a202b_1500x.jpg?v=1741310905",
+              "group": "apl-ps-2025-ipad-a16",
+              "color": "Yellow",
+              "price": 2049,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a.js",
+              "url": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a"
+            },
+            {
+              "name": "2025 iPad",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-16744992_1500x.jpg?v=1741310911",
+              "group": "apl-ps-2025-ipad-a16",
+              "color": "Silver",
+              "price": 2049,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a.js",
+              "url": "https://www.machines.com.my/products/2025-ipad-a16-md4d4zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/ipad-mini",
+          "products": [
+            {
+              "name": "iPad mini A20 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22320882_m_jpeg_1_5a1911db-a02e-41ba-915c-7020095033e3_1500x.jpg?v=1793020843",
+              "group": "apl-ps-ipad-mini-a20-pro",
+              "color": "Midnight",
+              "price": 2999,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/ipad-mini-a20-pro-mj6f4zp-a.js",
+              "url": "https://www.machines.com.my/products/ipad-mini-a20-pro-mj6f4zp-a"
+            },
+            {
+              "name": "iPad mini A20 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-22320902_m_jpeg_1_8d919e20-fbc0-4160-9c5d-83e53d12ed33_1500x.jpg?v=1793020903",
+              "group": "apl-ps-ipad-mini-a20-pro",
+              "color": "Starlight",
+              "price": 2999,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/ipad-mini-a20-pro-mj6f4zp-a.js",
+              "url": "https://www.machines.com.my/products/ipad-mini-a20-pro-mj6f4zp-a"
+            },
+            {
+              "name": "iPad mini A17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009305",
+              "group": "apl-ps-ipad-mini-a17-pro",
+              "color": "Purple",
+              "price": 2699,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a.js",
+              "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a"
+            },
+            {
+              "name": "iPad mini A17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009212",
+              "group": "apl-ps-ipad-mini-a17-pro",
+              "color": "Starlight",
+              "price": 2699,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a.js",
+              "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a"
+            },
+            {
+              "name": "iPad mini A17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Blue_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009117",
+              "group": "apl-ps-ipad-mini-a17-pro",
+              "color": "Blue",
+              "price": 2699,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a.js",
+              "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a"
+            },
+            {
+              "name": "iPad mini A17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPad_mini_Space_Gray_PDP_Image_Position_1_WiFi__WWEN_1500x.jpg?v=1729009079",
+              "group": "apl-ps-ipad-mini-a17-pro",
+              "color": "Space Gray",
+              "price": 2699,
+              "size": null,
+              "product_type": "ipad",
+              "shopify_api": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a.js",
+              "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-mxn63zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/ipad-accessories-1",
+          "products": [],
+          "is_collection": true
+        }
+      ]
+    },
+    {
+      "kategori_id": "iphone",
+      "url_kategori": "https://www.machines.com.my/pages/iphone",
+      "collection": [
+        {
+          "url": "https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a",
+          "products": [],
+          "is_collection": false
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-duo",
+          "products": [
+            {
+              "name": "iPhone Duo",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21444156_m_jpeg_1_1500x.jpg?v=1788982754",
+              "group": "apl-ps-iphone-duo",
+              "color": "Star White",
+              "price": 9499,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-duo-mk2d4x-a.js",
+              "url": "https://www.machines.com.my/products/iphone-duo-mk2d4x-a"
+            },
+            {
+              "name": "iPhone Duo",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21444165_m_jpeg_1_1500x.jpg?v=1788982803",
+              "group": "apl-ps-iphone-duo",
+              "color": "Night Sky",
+              "price": 9499,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-duo-mk2d4x-a.js",
+              "url": "https://www.machines.com.my/products/iphone-duo-mk2d4x-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-17",
+          "products": [
+            {
+              "name": "iPhone 17",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Black_PDP_Image_Position_1_Black_Colour__MY-EN_1500x.jpg?v=1757462345",
+              "group": "m_iphone-17",
+              "color": "Black",
+              "price": 4299,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-256gb-lavender.js",
+              "url": "https://www.machines.com.my/products/iphone-17-256gb-lavender"
+            },
+            {
+              "name": "iPhone 17",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_White_PDP_Image_Position_1_White_Colour__MY-EN_1500x.jpg?v=1757462299",
+              "group": "m_iphone-17",
+              "color": "White",
+              "price": 4299,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-256gb-lavender.js",
+              "url": "https://www.machines.com.my/products/iphone-17-256gb-lavender"
+            },
+            {
+              "name": "iPhone 17",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Lavender_PDP_Image_Position_1_Lavender_Colour__MY-EN_1500x.jpg?v=1757462273",
+              "group": "m_iphone-17",
+              "color": "Lavender",
+              "price": 4299,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-256gb-lavender.js",
+              "url": "https://www.machines.com.my/products/iphone-17-256gb-lavender"
+            },
+            {
+              "name": "iPhone 17",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Sage_PDP_Image_Position_1_Sage_Colour__MY-EN_3cce5f8c-45e6-49a5-98ca-247399dd7845_1500x.jpg?v=1757462177",
+              "group": "m_iphone-17",
+              "color": "Sage",
+              "price": 4299,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-256gb-lavender.js",
+              "url": "https://www.machines.com.my/products/iphone-17-256gb-lavender"
+            },
+            {
+              "name": "iPhone 17",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Mist_Blue_PDP_Image_Position_1_Mist_Blue_Colour__MY-EN_1500x.jpg?v=1757462287",
+              "group": "m_iphone-17",
+              "color": "Mist Blue",
+              "price": 4299,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-256gb-lavender.js",
+              "url": "https://www.machines.com.my/products/iphone-17-256gb-lavender"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-17-pro",
+          "products": [
+            {
+              "name": "iPhone 17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Cosmic_Orange_PDP_Image_Position_1_Cosmic_Orange_Colour__MY-EN_1500x.jpg?v=1757459510",
+              "group": "m_iphone-17-pro",
+              "color": "Cosmic Orange",
+              "price": 4899,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue"
+            },
+            {
+              "name": "iPhone 17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Deep_Blue_PDP_Image_Position_1_Deep_Blue_Colour__MY-EN_90a24dbb-08e0-4f91-bd6c-e3da644f211c_1500x.jpg?v=1757459628",
+              "group": "m_iphone-17-pro",
+              "color": "Deep Blue",
+              "price": 4899,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue"
+            },
+            {
+              "name": "iPhone 17 Pro",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Silver_PDP_Image_Position_1_Silver_Colour__MY-EN_1500x.jpg?v=1757458555",
+              "group": "m_iphone-17-pro",
+              "color": "Silver",
+              "price": 4899,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-256gb-deep-blue"
+            },
+            {
+              "name": "iPhone 17 Pro Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Cosmic_Orange_PDP_Image_Position_1_Cosmic_Orange_Colour__MY-EN_1500x.jpg?v=1757944834",
+              "group": "m_iphone-17-pro-max",
+              "color": "Cosmic Orange",
+              "price": 5399,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange.js",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange"
+            },
+            {
+              "name": "iPhone 17 Pro Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Deep_Blue_PDP_Image_Position_1_Deep_Blue_Colour__MY-EN_1500x.jpg?v=1774073599",
+              "group": "m_iphone-17-pro-max",
+              "color": "Deep Blue",
+              "price": 5399,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange.js",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange"
+            },
+            {
+              "name": "iPhone 17 Pro Max",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_17_Pro_Max_Silver_PDP_Image_Position_1_Silver_Colour__MY-EN_b5534b26-4abd-4236-8b09-0dbcef5e8c41_1500x.jpg?v=1757457871",
+              "group": "m_iphone-17-pro-max",
+              "color": "Silver",
+              "price": 5399,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange.js",
+              "url": "https://www.machines.com.my/products/iphone-17-pro-max-256gb-cosmic-orange"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone17e",
+          "products": [
+            {
+              "name": "iPhone 17e",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19242463_m_jpeg_1_72ace0ae-e7e7-4bd5-9010-20daf8839868_1500x.jpg?v=1772476445",
+              "group": "machines_iphone-17e",
+              "color": "Soft Pink",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a.js",
+              "url": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a"
+            },
+            {
+              "name": "iPhone 17e",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19242471_m_jpeg_1_1516ade0-1686-4e4d-8b79-74a82785275f_1500x.jpg?v=1772476462",
+              "group": "machines_iphone-17e",
+              "color": "White",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a.js",
+              "url": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a"
+            },
+            {
+              "name": "iPhone 17e",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11_1500x.jpg?v=1772476483",
+              "group": "machines_iphone-17e",
+              "color": "Black",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a.js",
+              "url": "https://www.machines.com.my/products/iphone-17e-mhrv4x-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-air",
+          "products": [
+            {
+              "name": "iPhone Air",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN_1500x.jpg?v=1757461963",
+              "group": "m_iphone-air",
+              "color": "Cloud White",
+              "price": 3699,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue"
+            },
+            {
+              "name": "iPhone Air",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Light_Gold_PDP_Image_Position_1_Light_Gold_Colour__MY-EN_1500x.jpg?v=1757462218",
+              "group": "m_iphone-air",
+              "color": "Light Gold",
+              "price": 3699,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue"
+            },
+            {
+              "name": "iPhone Air",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN_1500x.jpg?v=1757462492",
+              "group": "m_iphone-air",
+              "color": "Sky Blue",
+              "price": 3699,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue"
+            },
+            {
+              "name": "iPhone Air",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1_1500x.jpg?v=1757461747",
+              "group": "m_iphone-air",
+              "color": "Space Black",
+              "price": 3699,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue.js",
+              "url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-16",
+          "products": [
+            {
+              "name": "iPhone 16",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Ultramarine_PDP_Image_Position_1a_Ultramarine_Colour__MY-EN_f279a9d3-4833-46df-aeec-047a7811ae4a_1500x.jpg?v=1725954922",
+              "group": "apl-ps-iphone-16",
+              "color": "Ultramarine",
+              "price": 3799,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine.js",
+              "url": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine"
+            },
+            {
+              "name": "iPhone 16",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Teal_PDP_Image_Position_1a_Teal_Colour__MY-EN_1500x.jpg?v=1725955293",
+              "group": "apl-ps-iphone-16",
+              "color": "Teal",
+              "price": 3799,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine.js",
+              "url": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine"
+            },
+            {
+              "name": "iPhone 16",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Pink_PDP_Image_Position_1a_Pink_Colour__MY-EN_1500x.jpg?v=1725954714",
+              "group": "apl-ps-iphone-16",
+              "color": "Pink",
+              "price": 3799,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine.js",
+              "url": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine"
+            },
+            {
+              "name": "iPhone 16",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_White_PDP_Image_Position_1a_White_Colour__MY-EN_1500x.jpg?v=1725954365",
+              "group": "apl-ps-iphone-16",
+              "color": "White",
+              "price": 3799,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine.js",
+              "url": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine"
+            },
+            {
+              "name": "iPhone 16",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6_1500x.jpg?v=1725953831",
+              "group": "apl-ps-iphone-16",
+              "color": "Black",
+              "price": 3799,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine.js",
+              "url": "https://www.machines.com.my/products/iphone-16-128gb-ultramarine"
+            },
+            {
+              "name": "iPhone 16 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Plus_Ultramarine_PDP_Image_Position_1a_Ultramarine_Colour__MY-EN_1500x.jpg?v=1725957808",
+              "group": "apl-ps-iphone-16-plus",
+              "color": "Ultramarine",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink.js",
+              "url": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink"
+            },
+            {
+              "name": "iPhone 16 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Plus_Teal_PDP_Image_Position_1a_Teal_Colour__MY-EN_1500x.jpg?v=1725958004",
+              "group": "apl-ps-iphone-16-plus",
+              "color": "Teal",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink.js",
+              "url": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink"
+            },
+            {
+              "name": "iPhone 16 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Plus_Pink_PDP_Image_Position_1a_Pink_Colour__MY-EN_1500x.jpg?v=1725957584",
+              "group": "apl-ps-iphone-16-plus",
+              "color": "Pink",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink.js",
+              "url": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink"
+            },
+            {
+              "name": "iPhone 16 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/files/iPhone_16_Plus_White_PDP_Image_Position_1a_White_Colour__MY-EN_1500x.jpg?v=1725957227",
+              "group": "apl-ps-iphone-16-plus",
+              "color": "White",
+              "price": null,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink.js",
+              "url": "https://www.machines.com.my/products/iphone-16-plus-128gb-pink"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-15-pro",
+          "products": [
+            {
+              "name": "iPhone 15 Pro Max",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25_1500x.jpg?v=1705481348",
+              "group": "apl-ps-iphone-15-pro-max",
+              "color": "Blue Titanium",
+              "price": 7499,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-pro-mu7k3zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-pro-mu7k3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-15",
+          "products": [
+            {
+              "name": "iPhone 15",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN_411a5b11-e015-40c9-a8ea-72bfea91a4c1_1500x.jpg?v=1705480793",
+              "group": "apl-ps-iphone-15",
+              "color": "Pink",
+              "price": 3199,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mtp13zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mtp13zp-a"
+            },
+            {
+              "name": "iPhone 15",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_1e72ee66-26eb-4f82-8bb3-de765f0f0a94_1500x.jpg?v=1705480744",
+              "group": "apl-ps-iphone-15",
+              "color": "Blue",
+              "price": 3199,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mtp13zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mtp13zp-a"
+            },
+            {
+              "name": "iPhone 15",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd_1500x.jpg?v=1705480739",
+              "group": "apl-ps-iphone-15",
+              "color": "Black",
+              "price": 3199,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mtp13zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mtp13zp-a"
+            },
+            {
+              "name": "iPhone 15 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Pink_PDP_Image_Position-1__GBEN_c9b8bd54-93bb-45cf-b69e-796363df8cbc_1500x.jpg?v=1705481016",
+              "group": "apl-ps-iphone-15-plus",
+              "color": "Pink",
+              "price": 3999,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mu163zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mu163zp-a"
+            },
+            {
+              "name": "iPhone 15 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Yellow_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705481049",
+              "group": "apl-ps-iphone-15-plus",
+              "color": "Yellow",
+              "price": 3999,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mu163zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mu163zp-a"
+            },
+            {
+              "name": "iPhone 15 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Green_PDP_Image_Position-1__GBEN_90b25623-074f-4e98-9a63-92ce2d872a98_1500x.jpg?v=1705480976",
+              "group": "apl-ps-iphone-15-plus",
+              "color": "Green",
+              "price": 3999,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mu163zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mu163zp-a"
+            },
+            {
+              "name": "iPhone 15 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN_57319a66-1f86-4903-bc25-45a9807bdbed_1500x.jpg?v=1705480959",
+              "group": "apl-ps-iphone-15-plus",
+              "color": "Blue",
+              "price": 3999,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mu163zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mu163zp-a"
+            },
+            {
+              "name": "iPhone 15 Plus",
+              "image": "https://www.machines.com.my/cdn/shop/products/iPhone_15_Plus_Black_PDP_Image_Position-1__GBEN_8a046e60-6e47-45ff-8c07-3a2d823e91be_1500x.jpg?v=1705480965",
+              "group": "apl-ps-iphone-15-plus",
+              "color": "Black",
+              "price": 3999,
+              "size": null,
+              "product_type": "iphone",
+              "shopify_api": "https://www.machines.com.my/products/iphone-15-mu163zp-a.js",
+              "url": "https://www.machines.com.my/products/iphone-15-mu163zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-accessories",
+          "products": [],
+          "is_collection": true
+        }
+      ]
+    },
+    {
+      "kategori_id": "applewatch",
+      "url_kategori": "https://www.machines.com.my/pages/apple-watch",
+      "collection": [
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-series-12",
+          "products": [
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469919_m_jpeg_1_1500x.jpg?v=1788983248",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Dark Bronze",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470075_m_jpeg_1_1500x.jpg?v=1788982536",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Light Gold",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469841_m_jpeg_1_1500x.jpg?v=1788983386",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Black",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469859_m_jpeg_1_1500x.jpg?v=1788982752",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Space Grey",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470095_m_jpeg_1_1500x.jpg?v=1788982497",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Pearl White",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469976_m_jpeg_1_1500x.jpg?v=1788982605",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Night Blue",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470064_m_jpeg_1_1500x.jpg?v=1788982711",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Natural",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21470086_m_jpeg_1_1500x.jpg?v=1788982635",
+              "group": "apl-ps-apple-watch-series-12-sport-band",
+              "color": "Radiant Gold",
+              "price": 1499,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjea4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Milanese Loop",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469887_m_jpeg_1_1500x.jpg?v=1788982446",
+              "group": "apl-ps-apple-watch-series-12-milanese-loop",
+              "color": "Dark Bronze",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Milanese Loop",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469911_m_jpeg_1_1500x.jpg?v=1788982710",
+              "group": "apl-ps-apple-watch-series-12-milanese-loop",
+              "color": "Radiant Gold",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a"
+            },
+            {
+              "name": "Apple Watch Series 12 Milanese Loop",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21469870_m_jpeg_1_1500x.jpg?v=1788982715",
+              "group": "apl-ps-apple-watch-series-12-milanese-loop",
+              "color": "Natural",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgl4x-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-series-11",
+          "products": [
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079843_m_jpeg_1_1500x.jpg?v=1757470528",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Space Gray",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079835_m_jpeg_1_1500x.jpg?v=1757470538",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079827_m_jpeg_1_1500x.jpg?v=1757470544",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Rose Gold",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079819_m_jpeg_1_1500x.jpg?v=1757470522",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Jet Black",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Sport_Band_Stone_Gray_PDP_Image_Position_1__MY-EN_1500x.jpg?v=1758093917",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Natural",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079859_m_jpeg_1_1500x.jpg?v=1757470544",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Gold",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071_1500x.webp?v=1758091022",
+              "group": "apl-ps-apple-watch-series-11-sport-band",
+              "color": "Slate",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu44x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Milanese Loop",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079875_m_jpeg_1_1500x.jpg?v=1757470597",
+              "group": "apl-ps-apple-watch-series-11-milanese-loop",
+              "color": "Natural",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Milanese Loop",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079851_m_jpeg_1_1500x.jpg?v=1757470555",
+              "group": "apl-ps-apple-watch-series-11-milanese-loop",
+              "color": "Gold",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a"
+            },
+            {
+              "name": "Apple Watch Series 11 Milanese Loop",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18079899_m_jpeg_1_1500x.jpg?v=1757470545",
+              "group": "apl-ps-apple-watch-series-11-milanese-loop",
+              "color": "Slate",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mf8u4x-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-series-9",
+          "products": [
+            {
+              "name": "Apple Watch Series 9 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_Series_9_LTE_45mm_PRODUCTRED_Aluminum_PRODUCTRED_Sport_Band_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705477096",
+              "group": "apl-ps-apple-watch-series-9-sport-band",
+              "color": "(PRODUCT)RED",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-9-sport-band-mrye3zp-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-9-sport-band-mrye3zp-a"
+            },
+            {
+              "name": "Apple Watch Series 9 Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_Series_9_LTE_45mm_Pink_Aluminum_Light_Pink_Sport_Band_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705477169",
+              "group": "apl-ps-apple-watch-series-9-sport-band",
+              "color": "Pink",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-9-sport-band-mrye3zp-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-9-sport-band-mrye3zp-a"
+            },
+            {
+              "name": "Apple Watch Series 9 Sport Loop",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_Series_9_LTE_45mm_Pink_Aluminum_Light_Pink_Sport_Loop_PDP_Image_Position-1__GBEN_1500x.jpg?v=1705477215",
+              "group": "apl-ps-apple-watch-series-9-sport-loop",
+              "color": "Pink",
+              "price": 1299,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/apple-watch-series-9-sport-loop-mrmm3zp-a.js",
+              "url": "https://www.machines.com.my/products/apple-watch-series-9-sport-loop-mrmm3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-se",
+          "products": [
+            {
+              "name": "2026 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21457240_m_jpeg_1_3d7738b3-5fe4-4002-a87f-e4e22393b470_1500x.jpg?v=1788983945",
+              "group": "apl-ps-2026-apple-watch-se-sport-band-3rd-generation",
+              "color": "Midnight",
+              "price": 899,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjkr4x-a.js",
+              "url": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjkr4x-a"
+            },
+            {
+              "name": "2026 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21457272_m_jpeg_1_1500x.jpg?v=1788983742",
+              "group": "apl-ps-2026-apple-watch-se-sport-band-3rd-generation",
+              "color": "Starlight",
+              "price": 899,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjkr4x-a.js",
+              "url": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjkr4x-a"
+            },
+            {
+              "name": "2025 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18080311_m_jpeg_1_1500x.jpg?v=1757470537",
+              "group": "apl-ps-2025-apple-watch-se-sport-band-3rd-generation",
+              "color": "Midnight",
+              "price": 899,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a.js",
+              "url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a"
+            },
+            {
+              "name": "2025 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-18080319_m_jpeg_1_1500x.jpg?v=1757470565",
+              "group": "apl-ps-2025-apple-watch-se-sport-band-3rd-generation",
+              "color": "Starlight",
+              "price": 899,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a.js",
+              "url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-se-2nd-gen",
+          "products": [
+            {
+              "name": "2024 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_ce2a02f3-7181-4306-bcdc-9176eae5947a_1500x.jpg?v=1726226582",
+              "group": "apl-ps-2024-apple-watch-se-sport-band-2nd-generation",
+              "color": "Midnight",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a.js",
+              "url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a"
+            },
+            {
+              "name": "2024 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_2b3abe5f-4dc6-4f24-85bd-9029d65b0287_1500x.jpg?v=1726226740",
+              "group": "apl-ps-2024-apple-watch-se-sport-band-2nd-generation",
+              "color": "Starlight",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a.js",
+              "url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a"
+            },
+            {
+              "name": "2024 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/files/Apple_Watch_SE_40mm_GPS_Silver_Aluminum_Sport_Band_Denim_PDP_Image_Position_1__GBEN_0435c86a-e712-439a-9921-e281c47ee347_1500x.jpg?v=1726226320",
+              "group": "apl-ps-2024-apple-watch-se-sport-band-2nd-generation",
+              "color": "Silver",
+              "price": null,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a.js",
+              "url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxec3zp-a"
+            },
+            {
+              "name": "2023 Apple Watch SE Sport Band",
+              "image": "https://www.machines.com.my/cdn/shop/products/Apple_Watch_SE_LTE_40mm_Silver_Aluminum_Storm_Blue_Sport_Band_PDP_Image_2023_Position-1__GBEN_2bbf07d4-08e0-4c16-b596-8179ce8d5f41_1500x.jpg?v=1705438325",
+              "group": "apl-ps-2023-apple-watch-se-sport-band-2nd-generation",
+              "color": "Silver",
+              "price": 849,
+              "size": null,
+              "product_type": "applewatch",
+              "shopify_api": "https://www.machines.com.my/products/2023-apple-watch-se-sport-band-2nd-generation-mrgm3zp-a.js",
+              "url": "https://www.machines.com.my/products/2023-apple-watch-se-sport-band-2nd-generation-mrgm3zp-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-accessories",
+          "products": [],
+          "is_collection": true
+        }
+      ]
+    },
+    {
+      "kategori_id": "music",
+      "url_kategori": "https://www.machines.com.my/pages/music",
+      "collection": [
+        {
+          "url": "https://www.machines.com.my/collections/airpods-pro-3",
+          "products": [
+            {
+              "name": "AirPods Pro 3",
+              "image": "https://www.machines.com.my/cdn/shop/files/AirPods_Pro_3_Sep25_PDP_Image_Position_1__SEA-EN_1500x.jpg?v=1758018794",
+              "group": "machines-airpods-pro-3",
+              "color": null,
+              "price": 799,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/airpods-pro-3-mfhp4za-a.js",
+              "url": "https://www.machines.com.my/products/airpods-pro-3-mfhp4za-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/products/airpods-max-sky-blue",
+          "products": [],
+          "is_collection": false
+        },
+        {
+          "url": "https://www.machines.com.my/collections/airpods",
+          "products": [
+            {
+              "name": "AirPods 5",
+              "image": "https://www.machines.com.my/cdn/shop/files/IMG-21439904_m_jpeg_1_1500x.jpg?v=1788984111",
+              "group": "apl-ps-airpods-5",
+              "color": "AirPods 5",
+              "price": 599,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/airpods-5-mkfw4za-a.js",
+              "url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a"
+            },
+            {
+              "name": "AirPods 4",
+              "image": "https://www.machines.com.my/cdn/shop/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371_1500x.jpg?v=1726225305",
+              "group": "apl-ps-airpods-4",
+              "color": null,
+              "price": 509,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/airpods-4-mxp63za-a.js",
+              "url": "https://www.machines.com.my/products/airpods-4-mxp63za-a"
+            },
+            {
+              "name": "AirPods 4 with Active Noise Cancellation",
+              "image": "https://www.machines.com.my/cdn/shop/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a_1500x.jpg?v=1726225340",
+              "group": "apl-ps-airpods-4-with-active-noise-cancellation",
+              "color": null,
+              "price": 649,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/airpods-4-with-active-noise-cancellation-mxp93za-a.js",
+              "url": "https://www.machines.com.my/products/airpods-4-with-active-noise-cancellation-mxp93za-a"
+            },
+            {
+              "name": "AirPods (3rd generation) with MagSafe Charging Case",
+              "image": "https://www.machines.com.my/cdn/shop/products/Airpods_PDP_Image_Position-1__WWEN_1500x.jpg?v=1705597285",
+              "group": "apl-ps-airpods-3rd-generation-with-magsafe-charging-case",
+              "color": null,
+              "price": null,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/airpods-3rd-generation-with-magsafe-charging-case-mme73za-a.js",
+              "url": "https://www.machines.com.my/products/airpods-3rd-generation-with-magsafe-charging-case-mme73za-a"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/beats",
+          "products": [
+            {
+              "name": "Beats 360 Over-Ear Headphones",
+              "image": "https://www.machines.com.my/cdn/shop/files/MJE14-a_1500x.jpg?v=1790560139",
+              "group": "apl_ps_beats-360-over-ear-headphones",
+              "color": null,
+              "price": 1249,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-360-over-ear-headphones-sky-with-sky-performance-knit-cushions.js",
+              "url": "https://www.machines.com.my/products/beats-360-over-ear-headphones-sky-with-sky-performance-knit-cushions"
+            },
+            {
+              "name": "Powerbeats Pro 2 — High-Performance Earbuds",
+              "image": "https://www.machines.com.my/cdn/shop/files/Powerbeats_Pro_2_-_Electric_Orange_-_1_1500x.jpg?v=1739843311",
+              "group": "powerbeats-pro-2-high-performance-earbuds",
+              "color": "Electric Orange",
+              "price": 1049,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand.js",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand"
+            },
+            {
+              "name": "Powerbeats Pro 2 — High-Performance Earbuds",
+              "image": "https://www.machines.com.my/cdn/shop/files/Powerbeats_Pro_2_-_Hyper_Purple_-_1_1500x.jpg?v=1739843997",
+              "group": "powerbeats-pro-2-high-performance-earbuds",
+              "color": "Hyper Purple",
+              "price": 1049,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand.js",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand"
+            },
+            {
+              "name": "Powerbeats Pro 2 — High-Performance Earbuds",
+              "image": "https://www.machines.com.my/cdn/shop/files/PowerbeatsPro2-QuickSand-1_1500x.jpg?v=1739844270",
+              "group": "powerbeats-pro-2-high-performance-earbuds",
+              "color": "Quick Sand",
+              "price": 1049,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand.js",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand"
+            },
+            {
+              "name": "Powerbeats Pro 2 — High-Performance Earbuds",
+              "image": "https://www.machines.com.my/cdn/shop/files/PowerbeatsPro2-JetBlack-1_1500x.jpg?v=1739844422",
+              "group": "powerbeats-pro-2-high-performance-earbuds",
+              "color": "Jet Black",
+              "price": 1049,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand.js",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-2-high-performance-earbuds-quick-sand"
+            },
+            {
+              "name": "Powerbeats Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MY5D2_1500x.png?v=1705409683",
+              "group": "apl-ps-powerbeats-pro",
+              "color": "Ivory",
+              "price": 1049,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/powerbeats-pro-my5d2zp-a.js",
+              "url": "https://www.machines.com.my/products/powerbeats-pro-my5d2zp-a"
+            },
+            {
+              "name": "Beats Fit Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MK2J3_1500x.png?v=1705409991",
+              "group": "apl-ps-beats-fit-pro",
+              "color": "Sage Grey",
+              "price": 849,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a.js",
+              "url": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a"
+            },
+            {
+              "name": "Beats Fit Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MK2H3_1500x.png?v=1705410027",
+              "group": "apl-ps-beats-fit-pro",
+              "color": "Stone Purple",
+              "price": 849,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a.js",
+              "url": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a"
+            },
+            {
+              "name": "Beats Fit Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MK2G3_1500x.png?v=1705410076",
+              "group": "apl-ps-beats-fit-pro",
+              "color": "White",
+              "price": 849,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a.js",
+              "url": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a"
+            },
+            {
+              "name": "Beats Fit Pro",
+              "image": "https://www.machines.com.my/cdn/shop/products/MK2F3_1500x.png?v=1705410115",
+              "group": "apl-ps-beats-fit-pro",
+              "color": "Black",
+              "price": 849,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a.js",
+              "url": "https://www.machines.com.my/products/beats-fit-pro-mk2f3zp-a"
+            },
+            {
+              "name": "Beats Solo Buds",
+              "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-BLACK-RGB-Angle01_v062_1500x.jpg?v=1719823618",
+              "group": "apl_ps_beats-solo-buds",
+              "color": "Matt Black",
+              "price": 349,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red.js",
+              "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red"
+            },
+            {
+              "name": "Beats Solo Buds",
+              "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-GINKO-RGB-Angle01_v062_1500x.jpg?v=1719823764",
+              "group": "apl_ps_beats-solo-buds",
+              "color": "Storm Grey",
+              "price": 349,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red.js",
+              "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red"
+            },
+            {
+              "name": "Beats Solo Buds",
+              "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-IRIS-RGB-Angle01_v074_1500x.jpg?v=1719823540",
+              "group": "apl_ps_beats-solo-buds",
+              "color": "Arctic Purple",
+              "price": 349,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red.js",
+              "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red"
+            },
+            {
+              "name": "Beats Solo Buds",
+              "image": "https://www.machines.com.my/cdn/shop/files/eComm_463_464-RED-RGB-Angle01_v064_1500x.jpg?v=1719823902",
+              "group": "apl_ps_beats-solo-buds",
+              "color": "Transparent Red",
+              "price": 349,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red.js",
+              "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red"
+            },
+            {
+              "name": "Beats Solo 4",
+              "image": "https://www.machines.com.my/cdn/shop/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0_1500x.jpg?v=1720681247",
+              "group": "apl_ps_beats-solo_4",
+              "color": "Matt Black",
+              "price": 899,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black.js",
+              "url": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black"
+            },
+            {
+              "name": "Beats Solo 4",
+              "image": "https://www.machines.com.my/cdn/shop/files/MUW43_1500x.jpg?v=1720681751",
+              "group": "apl_ps_beats-solo_4",
+              "color": "Slate Blue",
+              "price": 899,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black.js",
+              "url": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black"
+            },
+            {
+              "name": "Beats Solo 4",
+              "image": "https://www.machines.com.my/cdn/shop/files/MUW33_1500x.jpg?v=1720681837",
+              "group": "apl_ps_beats-solo_4",
+              "color": "Cloud Pink",
+              "price": 899,
+              "size": null,
+              "product_type": "music",
+              "shopify_api": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black.js",
+              "url": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black"
+            }
+          ],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/music-accessories",
+          "products": [],
+          "is_collection": true
+        }
+      ]
+    },
+    {
+      "kategori_id": "appleaccessories",
+      "url_kategori": "https://www.machines.com.my/pages/apple-accessories",
+      "collection": [
+        {
+          "url": "https://www.machines.com.my/collections/mac-accessories",
+          "products": [],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/ipad-accessories-1",
+          "products": [],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/iphone-accessories",
+          "products": [],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-watch-accessories",
+          "products": [],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/music-accessories",
+          "products": [],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/apple-tv-accessories",
+          "products": [],
+          "is_collection": true
+        },
+        {
+          "url": "https://www.machines.com.my/collections/airtag-accessories",
+          "products": [],
+          "is_collection": true
+        }
+      ]
+    }
+  ]
+}

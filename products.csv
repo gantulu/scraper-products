@@ -1,0 +1,9 @@
+id,kategori_id,name,color,image_link,collection_url
+1,mac,MacBook Air,,,
+2,mac,MacBook Pro,,,https://www.machines.com.my/collections/macbook-pro
+3,ipad,iPad Pro,,,
+4,ipad,iPad Air,,,
+5,iphone,iPhone Duo,Star White,,https://www.machines.com.my/collections/iphone-duo
+6,iphone,iPhone 17,,,
+7,applewatch,Apple Watch Ultra,,,
+8,music,AirPods Pro,,,
